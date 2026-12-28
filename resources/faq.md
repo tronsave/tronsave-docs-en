@@ -16,31 +16,31 @@ There are two common explanations.
 
 **Case 2 — Different matching strategy.** The bot and the website use different purchasing flows:
 
-* On the **website**, you can set the lowest possible price - which means the order may not match 100%.
-* On the **bot**, orders are always placed at the **`MEDIUM`** price to ensure every bot purchase matches 100%.
+* On the **website**, you can set a price; matching depends on supply at that price.
+* The bot uses the MEDIUM pricing strategy. Fulfilment depends on available supply and the order’s rules; check the quote and final order status.
 
-In most cases, the bot and website prices are the same. The bot's price is only higher than the website's when the system runs out of resources to match against.
+Compare quotes for the same receiving address, resource amount and duration. Different pricing strategies and available supply can affect the quote.
 
 {% hint style="info" %}
-If you want full control over price (and accept the chance of a partial fill), buy on the website. If you want a guaranteed 100% match, use the bot.
+Use the website to set your price. On either channel, review the quote and check the final order status before using the resources.
 {% endhint %}
 
 ## What are TRON Energy and Bandwidth?
 
-Energy and Bandwidth are the two resources every TRON transaction consumes. They are acquired by **locking (staking) TRX**, which generates these resources during the lock period. While your TRX is frozen, it cannot be traded, bought, or sold until it is unfrozen after a specified number of days.
+TRON transactions consume bandwidth; smart-contract calls also consume energy. An address can receive delegated energy, including rented energy, without staking its own TRX.
 
-* **Bandwidth** is granted as a reward for freezing TRX and is required for the byte size of a transaction.
-* **Energy** is an exclusive TRON resource representing a unit of CPU consumption within the network. It can only be obtained by freezing TRX.
+* **Bandwidth** covers the byte size of a transaction. Sources include the free daily allowance, staking TRX and renting Bandwidth.
+* **Energy** is used to execute smart contracts. You can stake TRX for Energy or receive delegated Energy, including rented Energy.
 
-Both resources are essential for creating and executing smart contracts. See [Energy & Bandwidth](../concepts/energy-and-bandwidth.md) for full details.
+For a USDT TRC-20 transfer, estimate energy from the recipient’s current USDT balance—approximately 130,285 energy if it is zero or 64,285 if it is greater than zero, regardless of whether the address received USDT before—and check the current transfer estimate because requirements can change; bandwidth is separate. See [Energy & Bandwidth](../concepts/energy-and-bandwidth.md) for full details.
 
 ## How do I get Energy?
 
-There are three ways to obtain Energy.
+You can cover Energy requirements by burning TRX, staking TRX or renting Energy.
 
 ### Method 1 - Burn TRX
 
-If your account does not have enough Energy, TRX is **automatically burned** during a transfer to cover the Bandwidth and Energy the transfer requires. Compared with consuming staked Energy, burning TRX is **not cost-effective**.
+If your account does not have enough Energy for a smart-contract call, TRX is **automatically burned** to cover the Energy shortfall. Bandwidth is separate; renting Energy does not provide Bandwidth.
 
 ### Method 2 - Freeze (stake) TRX
 
@@ -52,15 +52,15 @@ The Energy you obtain is calculated as:
 Energy obtained = (frozen TRX / total network frozen TRX) × total network Energy limit
 ```
 
-This distributes the fixed network Energy evenly across all frozen TRX. Frozen TRX can be thawed and retrieved after **14 days**. Consider this method if you have a lot of idle TRX.
+The allocation depends on your share of TRX staked for Energy across the network.
 
 {% hint style="warning" %}
-Staking locks your TRX for 14 days before it can be unfrozen and reclaimed. Plan accordingly if you need liquidity.
+The 14-day withdrawal waiting period starts after unstaking is requested. Plan accordingly if you need liquidity.
 {% endhint %}
 
 ### Method 3 - Buy Energy on TronSave
 
-Renting Energy through [TronSave](https://tronsave.io) saves on fees. You don't need to freeze a large amount of TRX or burn extra TRX, and you can save roughly **60–80%** of the handling fee.
+You can rent Energy through [TronSave](https://tronsave.io) without staking your own TRX. Renting TRON energy can reduce eligible transfer costs by up to 80%. Actual costs depend on the quote, duration and resources required. Check that the sending address has enough Energy and Bandwidth before transferring.
 
 See [Order Types](../concepts/order-types.md) and the [Quickstart](../getting-started/quickstart.md) to get started.
 

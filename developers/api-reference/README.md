@@ -6,6 +6,8 @@ description: >-
 
 # API Reference
 
+This guide covers the Energy and Bandwidth rental API. For TRON gRPC and HTTP API methods, see [Node API documentation](https://tronsave.io/node-api/docs).
+
 The TronSave API lets you buy, extend, and sell Energy and Bandwidth on the TRON network programmatically. Every endpoint is a JSON REST call over HTTPS.
 
 ## Base URLs
@@ -72,5 +74,5 @@ For error codes, HTTP status mapping, and rate-limit behavior, see [Errors & Rat
 
 ## Next steps
 
-* [Developer Quickstart](../quickstart.md) · [Authentication](../authentication.md) · [Environments & Networks](../environments.md)
+* [TRON Energy API Quickstart](../quickstart.md) · [Authentication](../authentication.md) · [Environments & Networks](../environments.md)
 * [Buy Resources](buy-resources/) · [Errors & Rate Limits](../errors-and-rate-limits.md)

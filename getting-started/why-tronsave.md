@@ -1,12 +1,12 @@
 ---
-description: The benefits of TronSave for buyers and providers — rent TRON Energy to cut transaction fees by up to ~70%, or earn ~18% APY on your staked TRX.
+description: "Explore TronSave benefits for buyers and providers: rent TRON Energy to reduce transfer costs, or earn ~18% APY by delegating resources from staked TRX (varies with market)."
 ---
 
 # Why TronSave?
 
 ## For buyers
 
-* **Save up to \~70%** on TRON transaction fees by renting Energy instead of burning TRX.
+* Renting TRON energy can reduce eligible transfer costs by up to 80%. Actual costs depend on the quote, duration and resources required.
 * **Rent in seconds** — individuals and projects alike get a simple flow on web, Telegram, and API.
 * **Pay only for what you need** — choose the [amount, duration, and price tier](../concepts/order-types.md) per order.
 * **Automate it** — integrate the [API](../developers/quickstart.md) or the [SDK](../developers/sdk.md) (TypeScript, Rust, Python, Java, PHP), so your app tops up resources programmatically.

@@ -4,16 +4,16 @@ description: TronSave is a marketplace for renting and managing TRON Energy & Ba
 
 # What is TronSave?
 
-**TronSave** is a marketplace built on TRON **Stake 2.0** that lets you **rent Energy and Bandwidth** instead of burning TRX on every transaction — cutting the cost of on‑chain actions (like USDT TRC‑20 transfers) by up to **\~70%**.
+**TronSave** is a marketplace built on TRON **Stake 2.0** that lets you **rent Energy and Bandwidth** for on-chain actions such as USDT TRC-20 transfers. Renting TRON energy can reduce eligible transfer costs by up to 80%. Actual costs depend on the quote, duration and resources required.
 
 It serves two sides of the same market:
 
-* **Buyers** rent Energy/Bandwidth on demand — via the [website](../guides/buy/), [Telegram](../guides/buy/on-telegram/), or the [API](../developers/quickstart.md) — and pay far less than the equivalent burned TRX.
+* **Buyers** rent Energy/Bandwidth on demand — via the [website](../guides/buy/), [Telegram](../guides/buy/on-telegram/), or the [API](../developers/quickstart.md) — at the quoted market rental rate.
 * **Providers (sellers)** delegate the Energy from their staked TRX to buyers and [earn APY](../concepts/pricing-and-apy.md) on otherwise idle resources.
 
 ## Why it exists
 
-Every TRON transaction consumes **Energy** (for smart‑contract execution) and **Bandwidth** (for transaction size). If you don't have enough staked, the network **burns TRX** to cover the difference, which gets expensive for frequent users, exchanges, and dApps. TronSave matches people who have spare staked resources with people who need them, so:
+TRON transactions consume **Bandwidth** (for transaction size); smart-contract calls also consume **Energy**. An address can receive delegated energy, including rented energy, without staking its own TRX. If your available resources are insufficient, the network **burns TRX** to cover the difference. TronSave matches people who have spare staked resources with people who need them, so:
 
 * Buyers pay the **market rate** for resources instead of the burn rate.
 * Providers turn idle staked TRX into **passive income**.

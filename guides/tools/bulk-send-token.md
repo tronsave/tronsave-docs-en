@@ -4,13 +4,13 @@ description: Send TRX or TRC20 tokens to many recipients in one batch using Save
 
 # Bulk Send Token
 
-**SaveSender** sends tokens to a large number of recipients efficiently and cost-effectively. It is built for the TRON network and integrates Energy and Bandwidth so you pay far less in TRX fees than a plain on-chain transfer.
+**SaveSender** sends TRX or TRC20 tokens to multiple recipients in a batch. You can review the estimated Energy requirements and buy Energy before approving and sending tokens.
 
 ## What you get
 
 * **Completely free to use** — no platform fees for sending tokens.
 * **Built for TRON** — optimized for TRX and TRC20 tokens.
-* **60–80% fee savings** — through integrated Energy and Bandwidth.
+* Renting TRON energy can reduce eligible transfer costs by up to 80%. Actual costs depend on the quote, duration and resources required.
 * **CSV upload** — prepare a list of recipients and amounts.
 * **Fast** — send to hundreds of addresses in a few minutes.
 

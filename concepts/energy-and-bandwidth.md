@@ -1,12 +1,12 @@
 ---
 description: >-
-  The two resources every TRON transaction consumes — and why renting them saves
-  money.
+  How TRON transactions use Bandwidth and smart-contract calls use Energy — and
+  how renting resources can reduce transfer costs.
 ---
 
 # Energy & Bandwidth
 
-Every action on the TRON network consumes two resources. Understanding them is the key to understanding why TronSave saves you money.
+TRON transactions consume bandwidth; smart-contract calls also consume energy. An address can receive delegated energy, including rented energy, without staking its own TRX.
 
 👉 **[Rent TRON energy on the TronSave market](https://tronsave.io/market)** — live prices for any amount and duration; the energy is delegated to your wallet, no staking needed.
 
@@ -26,13 +26,15 @@ Every action on the TRON network consumes two resources. Understanding them is t
 * **How you get it:** a small **free daily allowance** per account, plus staking TRX or renting.
 * **If you don't have enough:** the network burns a small amount of TRX.
 
+A USDT TRC-20 transfer typically uses approximately 345 Bandwidth points, counted separately from Energy. Check the current estimate before sending.
+
 ## Why rent instead of burn?
 
-When you lack staked resources, TRON burns TRX at the protocol rate. On TronSave you instead pay the **market rental rate**, which is typically **far cheaper** — up to **\~70%** savings for frequent operations like USDT transfers.
+When your available resources are insufficient, TRON burns TRX to cover the shortfall. On TronSave you pay the **market rental rate** for rented resources. Renting TRON energy can reduce eligible transfer costs by up to 80%. Actual costs depend on the quote, duration and resources required.
 
 |            | Burn TRX (no resources) | Rent on TronSave                      |
 | ---------- | ----------------------- | ------------------------------------- |
-| Cost basis | Protocol burn rate      | Market rate (often much lower)        |
+| Cost basis | Protocol burn rate      | Market rental rate                   |
 | Setup      | None                    | Place an order / hold a small balance |
 | Best for   | One‑off, tiny usage     | Frequent transfers, bots, dApps       |
 | One USDT transfer (receiver holds USDT) | \~6.4 TRX burned | Live quote on the [TRON energy market](https://tronsave.io/market) |

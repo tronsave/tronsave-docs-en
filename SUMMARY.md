@@ -1,6 +1,6 @@
 # Table of contents
 
-* [README](README.md)
+* [TronSave Documentation](README.md)
 
 ## Getting Started
 
@@ -20,7 +20,7 @@
 
 ## Developers
 
-* [Developer Quickstart](developers/quickstart.md)
+* [TRON Energy API Quickstart](developers/quickstart.md)
 * [Authentication](developers/authentication.md)
 * [Environments & Networks](developers/environments.md)
 * [Errors & Rate Limits](developers/errors-and-rate-limits.md)

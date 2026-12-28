@@ -6,6 +6,8 @@ description: >-
 
 # TRON Energy API Quickstart
 
+This guide covers the Energy and Bandwidth rental API. For TRON gRPC and HTTP API methods, see [Node API documentation](https://tronsave.io/node-api/docs).
+
 This guide walks you through your first TronSave API call — from getting an API key to having your first Energy order successfully filled — in about **10 minutes**.
 
 ## Before you begin
@@ -80,7 +82,9 @@ Content-Type: application/json
 
 **Request fields:**
 
-<table><thead><tr><th width="174">Field</th><th width="168">Example</th><th>Description</th></tr></thead><tbody><tr><td><code>receiver</code></td><td><code>"TFwUFW..."</code></td><td>The TRON address that will receive the Energy</td></tr><tr><td><code>resourceAmount</code></td><td><code>65000</code></td><td>Amount of Energy to buy (a single USDT TRC-20 transfer costs ~65,000 Energy, or ~130,000 if the recipient has never held USDT)</td></tr><tr><td><code>durationSec</code></td><td><code>259200</code></td><td>Rental duration in seconds — <code>259200</code> = 3 days</td></tr><tr><td><code>unitPrice</code></td><td><code>"MEDIUM"</code></td><td>See the pricing table below</td></tr></tbody></table>
+<table><thead><tr><th width="174">Field</th><th width="168">Example</th><th>Description</th></tr></thead><tbody><tr><td><code>receiver</code></td><td><code>"TFwUFW..."</code></td><td>The TRON address that will receive the Energy; for a USDT transfer, use the address that will send USDT</td></tr><tr><td><code>resourceAmount</code></td><td><code>65000</code></td><td>Amount of Energy to rent, not a fixed transaction requirement. Check the transfer estimate before ordering.</td></tr><tr><td><code>durationSec</code></td><td><code>259200</code></td><td>Rental duration in seconds — <code>259200</code> = 3 days</td></tr><tr><td><code>unitPrice</code></td><td><code>"MEDIUM"</code></td><td>See the pricing table below</td></tr></tbody></table>
+
+A USDT transfer needs about 64,285 energy if the recipient already holds USDT, or about 130,285 if its USDT balance is zero.
 
 **Choosing `unitPrice`:**
 
