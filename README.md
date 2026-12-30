@@ -4,14 +4,14 @@ description: >-
   purchasing via the TronSave REST API or SDK — in minutes.
 ---
 
-# TronSave — Rent TRON Energy & Bandwidth (Docs + API)
+# TronSave Documentation
 
 **TronSave** is a marketplace for renting and managing **TRON Energy & Bandwidth**. Pay a fraction of the burn-TRX cost for transactions like USDT (TRC‑20) transfers, or earn yield by renting out the resources from your staked TRX.
 
 Built on TRON **Stake 2.0**. Top 3 — TRON Hackathon S4 · 1st‑place Builder — S5.
 
 {% hint style="info" %}
-**New here?** Buy your first Energy in under 10 minutes → [Quickstart](getting-started/quickstart.md). **Integrating?** Jump to the [Developer Quickstart](developers/quickstart.md).
+**New here?** Buy your first Energy in under 10 minutes → [Quickstart](getting-started/quickstart.md). **Integrating?** Jump to the [TRON Energy API Quickstart](developers/quickstart.md).
 {% endhint %}
 
 ## Choose your path

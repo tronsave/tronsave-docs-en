@@ -32,7 +32,7 @@ This usually means one of the following:
 * If you don't need immediate delivery, use a [Pending Order](../guides/buy/on-the-website/pending-order.md), which waits in the order book until the market can match your price.
 
 {% hint style="info" %}
-On the bot/Telegram, orders are always submitted at the **MEDIUM** price to guarantee a 100% match, so a bot purchase can cost more than a website order where you set the lowest possible price. The two prices only diverge when the system is short on resources.
+The bot uses the MEDIUM pricing strategy. Fulfilment depends on available supply and the order’s rules; check the quote and final order status.
 {% endhint %}
 
 ### "A pending order already exists"

@@ -1,4 +1,5 @@
 ---
+description: "How to update Early Unstake permissions for a multisig wallet using TRONSCAN or TronLink."
 hidden: true
 ---
 
@@ -8,7 +9,9 @@ If your wallet uses a multisig setup, follow these steps to update Early Unstake
 
 {% tabs %}
 {% tab title="PC (TRONSCAN)" %}
-#### Step 1: Open the Authorized Wallet on TRONSCAN
+## Using TRONSCAN
+
+### Step 1: Open the Authorized Wallet on TRONSCAN
 
 1. Go to [TRONSCAN](https://tronscan.org/wallet/permissions).
 2. Connect **Wallet B** – the wallet that was granted Owner Permission by your unstaking wallet (Wallet A).
@@ -18,7 +21,7 @@ If your wallet uses a multisig setup, follow these steps to update Early Unstake
 
 <figure><img src="../../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
 
-#### Step 2: Update Owner Permission
+### Step 2: Update Owner Permission
 
 Under **Owner Permission**, configure:
 
@@ -26,7 +29,7 @@ Under **Owner Permission**, configure:
 * **Threshold:** `1`
 * **Weight:** `1`
 
-#### Step 3: Update Active Permission
+### Step 3: Update Active Permission
 
 Under **Active Permission**, keep only **one Active Permission** for TronSave.
 
@@ -43,7 +46,7 @@ Under **Active Permission**, keep only **one Active Permission** for TronSave.
 
 <figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
 
-#### Step 4: Save the Changes
+### Step 4: Save the Changes
 
 * Click **Save** to update the permissions. The transaction requires approximately **100 TRX** in network fees. Make sure **Wallet A** has at least **100 TRX** available.
 
@@ -55,7 +58,9 @@ Under **Active Permission**, keep only **one Active Permission** for TronSave.
 {% endtab %}
 
 {% tab title="TronLink Extension" %}
-#### Step 1: Open the Authorized Wallet on TronLink Extension
+## Using TronLink
+
+### Step 1: Open the Authorized Wallet on TronLink Extension
 
 1. Log in to the **TronLink Extension** with **Wallet B** – the wallet that was granted Owner Permission by your unstaking wallet (Wallet A).
 2. Choose "**More**" > "**Account Permissions**" to enter the corresponding webpage.
@@ -68,7 +73,7 @@ Under **Active Permission**, keep only **one Active Permission** for TronSave.
 
 <figure><img src="../../.gitbook/assets/image (79).png" alt=""><figcaption></figcaption></figure>
 
-#### Step 2: Update Owner Permission
+### Step 2: Update Owner Permission
 
 Under **Owner Permission**, configure:
 
@@ -76,7 +81,7 @@ Under **Owner Permission**, configure:
 * **Threshold:** `1`
 * **Weight:** `1`
 
-#### Step 3: Update Active Permission
+### Step 3: Update Active Permission
 
 Under **Active Permission**, keep only **one Active Permission** for TronSave.
 
@@ -90,7 +95,7 @@ Under **Active Permission**, keep only **one Active Permission** for TronSave.
 
 <figure><img src="../../.gitbook/assets/image (80).png" alt=""><figcaption></figcaption></figure>
 
-#### Step 4: Save the Changes
+### Step 4: Save the Changes
 
 * Click **Save** to update the permissions. The transaction requires approximately **100 TRX** in network fees. Make sure **Wallet A** has at least **100 TRX** available.
 

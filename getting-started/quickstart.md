@@ -11,10 +11,14 @@ There are two fast paths to your first Energy purchase. Pick one.
 1. Go to [tronsave.io/market](https://tronsave.io/market) and click **Connect** to connect your TRON wallet (e.g., TronLink).
 2. Choose **Buy**, then set:
    * **Resource**: Energy (default) or Bandwidth
-   * **Amount**: e.g. `65000` Energy (≈ one USDT TRC‑20 transfer; ≈ `130000` if the recipient has never held USDT)
+   * **Amount**: e.g. `65000` Energy. This is a rental amount, not a fixed transaction requirement; check the transfer estimate before ordering.
    * **Duration**: e.g., 1 hour or 3 days
    * **Price tier**: `MEDIUM` is a good default — see [Order Types](../concepts/order-types.md)
 3. Confirm and sign. Energy is delegated to your address within seconds once the order matches.
+
+A USDT transfer needs about 64,285 energy if the recipient already holds USDT, or about 130,285 if its USDT balance is zero.
+
+Rent Energy for the address that will **send USDT**, then check its available Energy and Bandwidth before transferring.
 
 {% hint style="success" %}
 That's it. To learn the different ways to buy (Normal, Pending, Smart, ZapBuy, Auto Buy), see [Buy Energy & Bandwidth](../guides/buy/).
@@ -24,7 +28,7 @@ That's it. To learn the different ways to buy (Normal, Pending, Smart, ZapBuy, A
 
 In about 10 minutes, you'll get an API key, deposit TRX, estimate cost, and place an order. Full walkthrough:
 
-➡️ [**Developer Quickstart**](../developers/quickstart.md)
+➡️ [**TRON Energy API Quickstart**](../developers/quickstart.md)
 
 Minimal version:
 
@@ -48,5 +52,5 @@ Use the **Nile testnet** — same flow, no real TRX:
 
 ## Next steps
 
-* [Developer Quickstart](../developers/quickstart.md) · [Authentication](../developers/authentication.md) · [API Reference](../developers/api-reference/)
+* [TRON Energy API Quickstart](../developers/quickstart.md) · [Authentication](../developers/authentication.md) · [API Reference](../developers/api-reference/)
 * [How It Works](how-it-works.md) · [Order Types](../concepts/order-types.md)
